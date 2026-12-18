@@ -1,26 +1,25 @@
 
-<html lang="en-US">
   <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>SAHIL-0001</title>
+<title></title>
 <meta name="generator" content="Jekyll v3.10.0" />
-<meta property="og:title" content="SAHIL-0001" />
+<meta property="og:title" content="" />
 <meta property="og:locale" content="en_US" />
-<link rel="canonical" href="https://sahilu7777y7.github.io/SAHIL-0001/" />
-<meta property="og:url" content="https://sahilu7777y7.github.io/SAHIL-0001/" />
-<meta property="og:site_name" content="SAHIL-0001" />
+<link rel="canonical" href="https://sahilu7777y7.github.io//" />
+<meta property="og:url" content="https://sahilu7777y7.github.io//" />
+<meta property="og:site_name" content="" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
-<meta property="twitter:title" content="SAHIL-0001" />
+<meta property="twitter:title" content="" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","headline":"SAHIL-0001","name":"SAHIL-0001","url":"https://sahilu7777y7.github.io/SAHIL-0001/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","headline":"","name":"","url":"https://sahilu7777y7.github.io//"}</script>
 <!-- End Jekyll SEO tag -->
 
-    <link rel="stylesheet" href="/SAHIL-0001/assets/css/style.css?v=a5af9b5782b8ce931da7d9bfa874b0064c76c7ee">
+    <link rel="stylesheet" href="//assets/css/style.css?v=a5af9b5782b8ce931da7d9bfa874b0064c76c7ee">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup Google Analytics -->
@@ -28,7 +27,7 @@
 
 
 <!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/SAHIL-0001/favicon.ico" -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="//favicon.ico" -->
 
 <!-- end custom head snippets -->
 
@@ -36,7 +35,7 @@
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
       
-      <h1><a href="https://sahilu7777y7.github.io/SAHIL-0001/">SAHIL-0001</a></h1>
+      <h1><a href="https://sahilu7777y7.github.io//"></a></h1>
       
 
       
@@ -135,12 +134,12 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
 </div>
 <div class="wrap">
   <header>
-    <div class="brand">𝗦𝗔𝗛𝗜𝗟 𝗩𝗜𝗣 𝗖𝗛𝗔𝗡𝗡𝗘𝗟</div>
+    <div class="brand">BAZIGAR x VIP�</div>
     <a class="badge" href="https://t.me/+OxA2xSt-ZT80MjVl" target="_blank" rel="noopener noreferrer">ADS BY SAHIL</a>
   </header>
   <main>
     <section class="hero">
-      <h1>𝗦𝗔𝗛𝗜𝗟 𝗩𝗜𝗣 𝗖𝗛𝗔𝗡𝗡𝗘𝗟</h1>
+      <h1>BAZIGAR x VIP�</h1>
       <div class="rule"></div>
       <p class="sub">Market insights, numbers &amp; trading-focused updates — all in one place.</p>
       <a class="cta" href="https://t.me/+OxA2xSt-ZT80MjVl" target="_blank" rel="noopener noreferrer">JOIN TELEGRAM</a>
@@ -154,7 +153,7 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
 
     <p class="note">Content is for information only and is not investment advice. Markets carry risk, and past performance does not guarantee future results.</p>
   </main>
-  <footer>© 2026 𝗦𝗔𝗛𝗜𝗟 𝗩𝗜𝗣 𝗖𝗛𝗔𝗡𝗡𝗘𝗟� 🗿� All rights reserved.</footer>
+  <footer>© 2026 BAZIGAR x VIP�� 🗿� All rights reserved.</footer>
 </div>
 </body>
 </html>

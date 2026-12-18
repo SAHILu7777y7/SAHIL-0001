@@ -134,12 +134,12 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
 </div>
 <div class="wrap">
   <header>
-    <div class="brand">BAZIGAR x VIP�</div>
+    <div class="brand">BAZIGAR x VIP </div>
     <a class="badge" href="https://t.me/+OxA2xSt-ZT80MjVl" target="_blank" rel="noopener noreferrer">ADS BY SAHIL</a>
   </header>
   <main>
     <section class="hero">
-      <h1>BAZIGAR x VIP�</h1>
+      <h1>BAZIGAR x VIP </h1>
       <div class="rule"></div>
       <p class="sub">Market insights, numbers &amp; trading-focused updates — all in one place.</p>
       <a class="cta" href="https://t.me/+OxA2xSt-ZT80MjVl" target="_blank" rel="noopener noreferrer">JOIN TELEGRAM</a>
@@ -153,11 +153,9 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
 
     <p class="note">Content is for information only and is not investment advice. Markets carry risk, and past performance does not guarantee future results.</p>
   </main>
-  <footer>© 2026 BAZIGAR x VIP�� 🗿� All rights reserved.</footer>
+  <footer>© 2026 BAZIGAR x VIP � 🗿� All rights reserved.</footer>
 </div>
 </body>
-</html>
-</script></head></html>
 
 
       

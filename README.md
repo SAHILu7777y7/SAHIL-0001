@@ -1,14 +1,55 @@
 
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>SAHIL-0001</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="SAHIL-0001" />
+<meta property="og:locale" content="en_US" />
+<link rel="canonical" href="https://sahilu7777y7.github.io/SAHIL-0001/" />
+<meta property="og:url" content="https://sahilu7777y7.github.io/SAHIL-0001/" />
+<meta property="og:site_name" content="SAHIL-0001" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="SAHIL-0001" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","headline":"SAHIL-0001","name":"SAHIL-0001","url":"https://sahilu7777y7.github.io/SAHIL-0001/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/SAHIL-0001/assets/css/style.css?v=a5af9b5782b8ce931da7d9bfa874b0064c76c7ee">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/SAHIL-0001/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://sahilu7777y7.github.io/SAHIL-0001/">SAHIL-0001</a></h1>
+      
+
+      
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>�</title>
-<meta name="description" content="Market insights, numbers and trading-focused updates in one place.">
-<meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Sora:wght@400;600&display=swap" rel="stylesheet">
+<meta name="description" content="Market insights, numbers and trading-focused updates in one place." />
+<meta name="theme-color" content="#000000" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&amp;family=Sora:wght@400;600&amp;display=swap" rel="stylesheet" />
 <style>
 :root{--bg:#000;--white:#fff;--soft:#a9b1c3;--blue:#1f6bff;--ice:#6fa3ff;--line:rgba(255,255,255,.14);
 --display:"Unbounded","Arial Black",Impact,sans-serif;--body:"Sora",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box}
@@ -76,6 +117,11 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1668507978060801');
 fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -111,4 +157,13 @@ fbq('track', 'PageView');
   <footer>© 2026 𝗦𝗔𝗛𝗜𝗟 𝗩𝗜𝗣 𝗖𝗛𝗔𝗡𝗡𝗘𝗟� 🗿� All rights reserved.</footer>
 </div>
 </body>
+</html>
+</script></head></html>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
 </html>
